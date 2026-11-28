@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Aura Types</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg: #0b0d12; --bg-2: #11141b; --border: #232938; --text: #e6e9f0; --muted: #8b93a7; --accent: #6c8cff; --accent-2: #22d3ee; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+    a { color: var(--accent); text-decoration: none; } a:hover { text-decoration: underline; }
+    .container { max-width: 800px; margin: 0 auto; padding: 0 20px; }
+    header.nav { position: sticky; top: 0; z-index: 50; background: rgba(11, 13, 18, 0.9); border-bottom: 1px solid var(--border); }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
+    .logo { font-weight: 700; font-size: 1.1rem; color: var(--text); }
+    .page-content { padding: 60px 0; }
+    h1 { font-size: 2rem; margin-bottom: 20px; font-weight: 800; }
+    h2 { font-size: 1.3rem; margin: 24px 0 10px; color: var(--accent-2); }
+    p { color: var(--muted); margin-bottom: 14px; }
+    footer { background: var(--bg-2); border-top: 1px solid var(--border); padding: 20px 0; text-align: center; margin-top: 40px; font-size: 0.8rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">⌨️ Aura Types</a>
+      <a href="index.html" class="btn" style="color: var(--text); font-size: 0.9rem;">Home</a>
+    </div>
+  </header>
+  <div class="container page-content">
+    <h1>About Aura Types</h1>
+    <p>Aura Types is a lightweight, privacy-first desktop application designed to help users master touch typing and learn C++ syntax simultaneously.</p>
+    <h2>Our Mission</h2>
+    <p>We believe that typing software shouldn't be bloated, filled with ads, or track your every keystroke. Most typing trainers today require you to create an account and sync your data to the cloud. Aura Types was built to change that.</p>
+    <h2>Who We Are</h2>
+    <p>We are <strong>LegendsLab</strong>, a small team of independent developers. Aura Types is an open-source project released under the MIT license, meaning anyone can inspect our code or contribute to it.</p>
+    <p>For any queries, contact us at <a href="mailto:aliwattoog9999@gmail.com">aliwattoog9999@gmail.com</a>.</p>
+  </div>
+  <footer>© <span id="year"></span> Aura Types · LegendsLab.</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
